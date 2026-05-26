@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+build/
+
+# Pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+.eslintcache
+*.local
+
+# Env / secrets
+.env
+.env.local
+backend/.env
+
+# Runtime data — keep models, dataset, but ignore the SQLite DB
+data/app.db
+data/app.db-journal
+
+# Optional ML artifacts (committed for convenience but allow re-training)
+# models/  # uncomment to ignore

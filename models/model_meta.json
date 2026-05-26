@@ -1,0 +1,39 @@
+{
+  "feature_columns": [
+    "location",
+    "area_sqft",
+    "bedrooms",
+    "bathrooms"
+  ],
+  "target": "price",
+  "locations": [
+    "Indiranagar",
+    "Koramangala",
+    "Whitefield",
+    "Marathahalli",
+    "Hebbal",
+    "Electronic City",
+    "Jayanagar",
+    "HSR Layout",
+    "Sarjapur Road",
+    "Yelahanka",
+    "Bandra West",
+    "Andheri West",
+    "Powai",
+    "Thane",
+    "Gurgaon Sector 56",
+    "Noida Sector 62",
+    "Dwarka",
+    "Hinjewadi",
+    "Kothrud",
+    "Wakad"
+  ],
+  "metrics": {
+    "R2": 0.9722333915538247,
+    "MAE": 1455996.8551513767,
+    "RMSE": 2573812.1348783625
+  },
+  "n_train": 4000,
+  "n_test": 1000,
+  "currency": "INR"
+}
